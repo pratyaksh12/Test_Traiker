@@ -1,3 +1,3 @@
 # Test_Traiker
 
-This repository is a test bed for Traicker’s draft pull request workflow.
+Test_Traiker is where Traicker tests its draft pull request workflow.
